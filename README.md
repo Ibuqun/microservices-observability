@@ -1,4 +1,4 @@
-# SRE Assessment
+# Microservices Observability Platform
 
 This repository contains observability artifacts for Google Online Boutique.
 
