@@ -1,4 +1,4 @@
-# Assessment Evidence Checklist
+# Verification Evidence Checklist
 
 Use this file for final proof points.
 

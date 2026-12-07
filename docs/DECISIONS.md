@@ -1,4 +1,4 @@
-# SRE Assessment Decisions
+# Architecture Decisions
 
 ## Collector Topology
 
